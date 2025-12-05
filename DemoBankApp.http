@@ -1,0 +1,6 @@
+@DemoBankApp_HostAddress = http://localhost:5137
+
+GET {{DemoBankApp_HostAddress}}/accountsearch/
+Accept: application/json
+
+###
